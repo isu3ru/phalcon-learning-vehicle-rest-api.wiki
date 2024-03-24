@@ -1,4 +1,4 @@
-# ## #3 - ORM - Overview of Commonly Used Functions
+#3 - ORM - Overview of Commonly Used Functions
 
 In the Phalcon PHP framework ORM, there are several commonly used methods to interact with the database.
 
